@@ -119,3 +119,20 @@ requirements.txt – Required Python libraries.
 Conclusion
 
 This project provided practical experience in data cleaning, exploratory data analysis, business performance evaluation and interactive dashboard development using Python and Power BI.
+
+
+Power BI Dashboard
+
+An interactive Power BI dashboard was developed to analyse business sales performance, revenue trends, product performance, regional sales and customer segments.
+
+Dashboard Preview
+
+https://github.com/prethiksha125/FUTURE_DS_01/blob/main/Screenshots/PowerBI_Dashboard.png
+
+Download Power BI Dashboard
+
+https://github.com/prethiksha125/FUTURE_DS_01/blob/main/Output/Business_Sales_Performance_Dashboard.pbix
+
+Project Repository
+
+https://github.com/prethiksha125/FUTURE_DS_01
